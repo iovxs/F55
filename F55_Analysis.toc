@@ -1,5 +1,12 @@
-\contentsline {section}{\numberline {1}Introduction}{2}{section.1}%
-\contentsline {section}{\numberline {2}Instructions}{2}{section.2}%
-\contentsline {section}{\numberline {3}Measurements}{2}{section.3}%
+\contentsline {section}{\numberline {1}WIPnotes}{2}{section.1}%
+\contentsline {section}{\numberline {2}Introduction}{2}{section.2}%
+\contentsline {paragraph}{Rayleigh fractionation}{2}{section*.2}%
+\contentsline {paragraph}{Notation}{2}{section*.3}%
+\contentsline {paragraph}{GMWL, isotope effects}{2}{section*.4}%
+\contentsline {paragraph}{OA-ICOS}{2}{section*.5}%
+\contentsline {section}{\numberline {3}Goals \& Measurements \cite {F55manual}}{2}{section.3}%
+\contentsline {paragraph}{Evaporation}{2}{section*.6}%
+\contentsline {paragraph}{Rainwater}{2}{section*.7}%
+\contentsline {paragraph}{Geolocation}{2}{section*.8}%
 \contentsline {section}{\numberline {4}Analysis}{2}{section.4}%
 \contentsline {section}{\numberline {5}Discussion}{2}{section.5}%

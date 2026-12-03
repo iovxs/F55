@@ -1,5 +1,6 @@
 \documentclass{article}
 
+\usepackage{multicol}
 \usepackage{pdfpages}
 \usepackage[margin=1in]{geometry}
 \usepackage{hyperref}
@@ -11,41 +12,64 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{booktabs}
+\usepackage[skip=2pt]{parskip}
 
 
 \begin{document}
 \include{refs}
-\title{F55: Raighley-Fractionation}
+\title{F55: Rayleigh-Fractionation}
 \author{Mats Reineke, Jonas Schmallenbach}
 \date{Experiment: 9.-11.11.2026}
 \maketitle
 \begin{abstract}
-    Rayleigh-fractionation decribes the change in factions of isotopes (isotopologues) of the same 
-    atom (molecule) in a reservoir when material is removed in progressive depletion (mainly through phase changes) and transported away instantaniously (Rayleigh process).
-    As part of the `Fortgeschrittenenpraktikum', a qualitative and quantitative analysis of the temperature dependent Raighley-Fractionation of the isotopes \ce{^{17}O}, \ce{^{18}O} and \ce{D}\,(\ce{^2H}) 
+    Rayleigh-fractionation describes the change in factions of isotopes (isotopologues) of the same 
+    atom (molecule) in a reservoir when material is removed in progressive depletion (mainly through phase changes) and transported away instantaneously (Rayleigh process).
+    As part of the `Fortgeschrittenenpraktikum', a qualitative and quantitative analysis of the temperature dependent Rayleigh-Fractionation of the isotopes \ce{^{17}O}, \ce{^{18}O} and \ce{D}\,(\ce{^2H}) 
     in water was conducted by evaporating water and measuring the remaining fractions, as well as observing the fractions in water vapor over the course of the evaporation of a droplet.
     The fractionation effect was further employed as a geographic tracer in an attempt to determine the origin of five water samples 
     by comparing measured values to a database. 
     For all samples, the analysis was done using the TIWA-45EP, utilizing off-axis integrated cavity output spectroscopy (OA-ICOS) which exploits
-    the varying vibration- and rotation-modes to differentiate isotopes, and later calibrated to given standards with the `LWIA Post Analysis' softaware. 
+    the varying vibration- and rotation-modes to differentiate isotopes, and later calibrated to given standards with the `LWIA Post Analysis' software. 
     The samples were injected into the measurement chamber using an auto-sampler.
-    We were able to confirm the expected teperature dependace of the fractionantion factor as well as observe a local meteoric water line for rainwater in Heidelberg.
-    The unknwon samples could not be located with complete certainty, but at least limited to few possible origins each, which suffices as a proof of concept for this technique.
+    We were able to confirm the expected temperature dependence of the fractionation factor as well as observe a local meteoric water line for rainwater in Heidelberg.
+    The unknown samples could not be located with complete certainty, but at least limited to few possible origins each, which suffices as a proof of concept for this technique.
 \end{abstract}
 
 \tableofcontents
 
 \newpage
+\begin{multicols}{2}
+\section{WIPnotes}
+
+mention explicit fract fac depend in intr
+ment diff alpha for isotope vs isotopologue (h2 vs dh vs d2)
+
 
 \section{Introduction}
+\paragraph{Rayleigh fractionation}
 
-\section{Instructions}
+\paragraph{Notation}
 
-\section{Measurements}
+\paragraph{GMWL, isotope effects}
+
+\paragraph{OA-ICOS}
+
+\section{Goals \& Measurements \cite{F55manual}}
+As per manual, the following measurements were conducted:
+\paragraph{Evaporation}
+To investigate the temperature dependence of the fractionation factor, three water reservoirs were heated to 40, 50 \& $60\unit{\degreeCelsius}$ and their temperature, 
+weight and water samples were taken over the span of $3\unit{\hour}$; the samples were subsequently analyzed using the TIWA-45EP. Additionally, fractionation values of vapor from an evaporating water droplet were recorded
+in order to observe their relative change throughout the process.
+\paragraph{Rainwater}
+Local rainwater samples over the span of 3 months were analyzed for their isotopologue fractions to draw conclusions regarding seasonal effects and observing the GMWL.
+\paragraph{Geolocation}
+Five samples of unknown origin were analyzed in order to use their isotope fractions as a geographic tracer by comparing to a database provided.
 
 \section{Analysis}
 
 \section{Discussion}
+
+\end{multicols}
 
 \newpage
 \bibliographystyle{plain}

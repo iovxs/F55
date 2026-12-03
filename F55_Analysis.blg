@@ -6,47 +6,45 @@ A level-1 auxiliary file: refs.aux
 Reallocating 'name_of_file' (item size: 1) to 6 items.
 The style file: plain.bst
 Reallocating 'name_of_file' (item size: 1) to 5 items.
-I found no \citation commands---while reading file F55_Analysis.aux
 Database file #1: refs.bib
-You've used 0 entries,
+You've used 1 entry,
             2118 wiz_defined-function locations,
-            498 strings with 4009 characters,
-and the built_in function-call counts, 18 in all, are:
-= -- 0
-> -- 0
+            506 strings with 4324 characters,
+and the built_in function-call counts, 394 in all, are:
+= -- 34
+> -- 33
 < -- 0
-+ -- 0
-- -- 0
-* -- 2
-:= -- 7
-add.period$ -- 0
-call.type$ -- 0
-change.case$ -- 0
++ -- 13
+- -- 12
+* -- 34
+:= -- 78
+add.period$ -- 4
+call.type$ -- 1
+change.case$ -- 8
 chr.to.int$ -- 0
-cite$ -- 0
-duplicate$ -- 0
-empty$ -- 1
-format.name$ -- 0
-if$ -- 1
+cite$ -- 1
+duplicate$ -- 9
+empty$ -- 19
+format.name$ -- 12
+if$ -- 72
 int.to.chr$ -- 0
-int.to.str$ -- 0
+int.to.str$ -- 1
 missing$ -- 0
-newline$ -- 3
-num.names$ -- 0
-pop$ -- 0
+newline$ -- 9
+num.names$ -- 2
+pop$ -- 8
 preamble$ -- 1
-purify$ -- 0
+purify$ -- 8
 quote$ -- 0
-skip$ -- 1
+skip$ -- 5
 stack$ -- 0
-substring$ -- 0
-swap$ -- 0
+substring$ -- 5
+swap$ -- 2
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 0
+type$ -- 4
 warning$ -- 0
-while$ -- 0
-width$ -- 0
-write$ -- 2
-(There was 1 error message)
+while$ -- 2
+width$ -- 2
+write$ -- 15
