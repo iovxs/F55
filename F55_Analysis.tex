@@ -46,13 +46,72 @@ ment diff alpha for isotope vs isotopologue (h2 vs dh vs d2)
 
 
 \section{Introduction}
-\paragraph{Rayleigh fractionation}
+Stable isotopes of water are natural tracers of the hydrological cycle, since every phase change slightly shifts their relative abundances (fractionation).
+The theoretical background summarized here follows \cite{F55manual}.
 
 \paragraph{Notation}
+Isotopes of an element differ only in their number of neutrons and thereby in mass; molecules differing only in their isotopic composition are called isotopologues. 
+The heavy isotopes have a very small relative abundance compared to the common isotope(s) which is characterized by the isotope ratio $R$, e.g.\ $R = \ce{^{18}O}/\ce{^{16}O}$. 
+As the absolute ratios are small and hardly comparable between instruments, they are reported as relative deviation from a standard which is measured alongside the sample to analyze.
+This gives rise to the $\delta$-notation
+\begin{equation}
+    \delta = \frac{R_\text{sample}}{R_\text{standard}} - 1 ,
+\end{equation}
+which is usually given in \textperthousand. The international reference is VSMOW (Vienna Standard Mean Ocean Water), with SLAP (Standard Light Antarctic Precipitation); 
+in the lab, in-house standards calibrated to this scale are measured alongside the samples. A positive $\delta$ means the sample is enriched (`heavier') relative to the standard.\\
+Isotopologues containing multiple rare isotopes (\ce{D2O}, \ce{HD^{18}O}) are negligibly rare, so they do not have to be considered here.
+
+\paragraph{Rayleigh fractionation}
+Isotopologues differ in their physical properties due to their mass; at equal temperature heavier molecules move slower ($v \propto m^{-1/2}$)
+and, having a larger mass, sit deeper in the binding potential as of their lower zero-point energy, resulting in a higher binding energy and lower vapor pressure. 
+During evaporation, the lighter isotopes therefore enter the vapor phase preferably, while the liquid becomes enriched in heavy isotopes. 
+This is quantified by the fractionation factor between phases $A$ and $B$
+\begin{equation}
+    \alpha_{B/A} = \frac{R_B}{R_A}, \qquad \varepsilon_{B/A} = \alpha_{B/A} - 1 .
+\end{equation}
+When the two phases are in equilibrium, $\alpha$ equals the equilibrium constant of the process.\
+Kinetic fractionation however, describes a one-way processes where the `product' is instantaneously transported away. 
+Natural evaporation is best characterized by a combination of the two that is highly dependent on specific conditions. 
+Since the energy levels of the isotopologues converge for higher temperatures, $|\varepsilon|$ decreases with $T$. 
+The effect is significantly stronger stronger for \ce{D} than for \ce{^{17}O} and \ce{^{18}O} due to the larger relative mass difference.\\
+A Rayleigh process describes a reservoir of $N$ molecules with ratio $R$ that is progressively depleted, the removed fraction $\mathrm{d}N$ 
+carrying the ratio $\alpha R$ and being removed instantaneously (kinetic fractionation). 
+For constant $\alpha$, the mass balance $RN = (R-\mathrm{d}R)(N-\mathrm{d}N) + \alpha R\,\mathrm{d}N$ yields $\mathrm{d}R/R = (\alpha-1)\,\mathrm{d}N/N$;
+solving this linear ODE gives
+\begin{equation}
+    \frac{R}{R_0} = f^{\,\alpha-1}, \qquad \ln\frac{1+\delta}{1+\delta_0} = (\alpha-1)\ln f ,
+    \label{eq:rayleigh}
+\end{equation}
+with the remaining fraction $f = N/N_0$ and initial values $R_0$, $\delta_0$. 
+With $\alpha = R_\text{vap}/R_\text{liq} < 1$, the remaining liquid becomes increasingly enriched, the logarithmic form allowing
+$\alpha$ to be obtained from a linear fit. 
+The vapor at a given time follows this enrichment with a constant offset, whereas the accumulated vapor
+must return to $\delta_0$ for $f \to 0$ by mass conservation.
 
 \paragraph{GMWL, isotope effects}
+Precipitation samples worldwide follow the Global Meteoric Water Line (GMWL) found by Craig in \cite{craig},
+\begin{equation}
+    \delta\mathrm{D} = 8\,\delta^{18}\mathrm{O} + 10\,\text{\textperthousand} .
+\end{equation}
+The slope reflects the ratio of the equilibrium fractionations of hydrogen and oxygen during condensation, the intercept the deuterium excess $d = \delta\mathrm{D} - 8\,\delta^{18}\mathrm{O}$,
+and the kinetic effects (humidity, temperature) in the source region of evaporation. 
+Water subject to evaporation, like closed lakes or our heated reservoirs, follows evaporation lines with
+smaller slopes due to the kinetic contribution.\\
+As rainout from an air mass is itself a Rayleigh process, with the condensate removing preferentially heavy isotopes, the remaining vapor becomes progressively depleted along its path.
+This leads to the continental effect (depletion further inland), the latitude and temperature effect (about $-0.6\,\text{\textperthousand}$ in $\delta^{18}\mathrm{O}$ per degree latitude, as colder
+air holds less vapor), the altitude effect ($-0.2$ to $-0.6\,\text{\textperthousand}$ per $100\unit{\metre}$), the seasonal effect (more depleted precipitation in winter) and the amount effect which shifts the fractionation dependent of the intensity of the rain events
+and depends on more complex interactions.
+The resulting geographic pattern of $\delta$-values allows drawing conclusions regarding the origin of a water sample.
 
 \paragraph{OA-ICOS}
+The rotational-vibrational absorption lines in the near infrared differ between isotopologues due to their different masses, so their concentrations can be determined separately via
+the Lambert-Beer law $I = I_0\exp(-\kappa(\lambda) L)$, with $\kappa$ proportional to the concentration of the absorbing isotopologue. To resolve the rare isotopologues, the absorption path is
+extended by a cavity of two highly reflective mirrors ($R \approx 0.9999$) to $L_\text{eff} = L/(1-R)$, i.e.\ by a factor of $\approx 10^4$. In OA-ICOS the laser is coupled into the cavity
+off-axis, spatially separating the reflections and suppressing resonances. The transmitted intensity is measured and integrated over time. 
+The ring-down time $\tau = L/(c(1-R))$ is characterized by the time (most of) the light needs to `pass' the whole effective length in the cavity. 
+The TIWA-45EP scans two lasers over lines of \ce{H2^{16}O}, \ce{H2^{18}O}, \ce{H2^{17}O} and \ce{HD^{16}O} and determines the isotope ratios from the line areas,
+taking cavity temperature and pressure into account. It is operated either in WVIA mode, sampling vapor directly, or in LWIA mode, in which an auto-sampler injects the liquid sample into a heater
+block, from where the vapor enters the evacuated cavity. The raw $\delta$-values are subsequently calibrated against the in-house standards using the `LWIA Post Analysis' software.
 
 \section{Goals \& Measurements \cite{F55manual}}
 As per manual, the following measurements were conducted:
@@ -60,8 +119,10 @@ As per manual, the following measurements were conducted:
 To investigate the temperature dependence of the fractionation factor, three water reservoirs were heated to 40, 50 \& $60\unit{\degreeCelsius}$ and their temperature, 
 weight and water samples were taken over the span of $3\unit{\hour}$; the samples were subsequently analyzed using the TIWA-45EP. Additionally, fractionation values of vapor from an evaporating water droplet were recorded
 in order to observe their relative change throughout the process.
+
 \paragraph{Rainwater}
 Local rainwater samples over the span of 3 months were analyzed for their isotopologue fractions to draw conclusions regarding seasonal effects and observing the GMWL.
+
 \paragraph{Geolocation}
 Five samples of unknown origin were analyzed in order to use their isotope fractions as a geographic tracer by comparing to a database provided.
 
