@@ -126,13 +126,22 @@ Five samples of unknown origin were analyzed in order to use their isotope fract
     \label{del_frac}
 \end{figure*}
 
+\begin{table*}[!b]
+    \centering
+    \begin{tabular}{r | c | l | c | l | c | l}
+
+        T [°C]  &   $\alpha_{\mathrm{D}}$ & $\chi ^2_{\mathrm{red}}  \, (\alpha_{\mathrm{D}})$  &  $\alpha_{^{18}\mathrm{O}}$   & $\chi ^2_{\mathrm{red}} \, (\alpha_{^{18}\mathrm{O}})$  &   $\alpha_{^{17}\mathrm{O}}$  & $\chi ^2_{\mathrm{red}} \, (\alpha_{^{17}\mathrm{O}})$ \\
+        \hline
+        $40$    &   $0.923 \pm 0.013$   &   $0.21$     &   $0.9768 \pm 0.0011$ &   $0.07$     &   $0.986 \pm 0.005$   &   $2.53$    \\
+        $50$    &   $0.941 \pm 0.006$   &   $0.26$     &   $0.9859 \pm 0.0009$ &   $0.47$     &   $0.951 \pm 0.017$   &   $122.83$ \\
+        $60$    &   $0.9481 \pm 0.0012$ &   $0.12$     &   $0.9820 \pm 0.0003$ &   $0.20$     &   $0.9866 \pm 0.0023$ &   $20.96$  \\
+
+    \end{tabular}
+    \caption{Fractionation factors determined by regression.}
+    \label{evap_frac_fac}
+\end{table*}
+
 \section{Analysis}
-\paragraph{Evaporation}
-The measured and calibrated $\delta$-Values (Figure~\ref{del_frac}) clearly show fractionation for all Temperatures.
-The $\delta ^{17}\mathrm{O}$-values show an unusual jump, and the reason is determined to be an error in calibration,
-where one of the in-house standards used a wrong $\delta ^{17}\mathrm{O}$-value of $0.0$.
-While the first samples taken for each temperature sit on the GMWL, the water lines, i.e. $\delta ^{18}\mathrm{O} / \delta \mathrm{D}$ (Figure~\ref{fig:evap_waterline}) 
-of the evaporation samples for each Temperature have slopes that are significantly lower than the one of the GMWL, confirming the (at least partly) kinetic nature of the process.
 \noindent
 \begin{minipage}{\linewidth}
     \centering
@@ -140,17 +149,45 @@ of the evaporation samples for each Temperature have slopes that are significant
     \captionof{figure}{Water line of the evaporation measurements.}
     \label{fig:evap_waterline}
 \end{minipage}
-The fractionation factors are determined from the measured $\delta$-values for each temperature by performing a fit of the function (see also~\ref{})
+\paragraph{Evaporation}
+The measured and calibrated $\delta$-Values (Figure~\ref{del_frac}) clearly show fractionation for all Temperatures.
+The $\delta ^{17}\mathrm{O}$-values show an unusual jump, and the reason is determined to be an error in calibration,
+where one of the in-house standards used a wrong $\delta ^{17}\mathrm{O}$-value of $0.0$.
+While the first samples taken for each temperature sit on the GMWL, the water lines, i.e. $\delta ^{18}\mathrm{O} / \delta \mathrm{D}$ (Figure~\ref{fig:evap_waterline}) 
+of the evaporation samples for each Temperature have slopes that are significantly lower than the one of the GMWL, confirming the (at least partly) kinetic nature of the process.
+
+The fractionation factors are determined from the measured $\delta$-values for each temperature by performing a fit of the function (see also~\ref{eq:rayleigh})
 $$ \delta = (1 + \delta_0) \left( \frac{N}{N_0} \right)^{\alpha - 1} - 1 $$
-to the data points.
+to the data points. The optimal values for $\alpha$ are listed in Table~\ref{evap_frac_fac}
+alongside their $\chi^2$-values.
+
+The $\chi^2$-test clearly rejects the model for the $\delta ^{17}O$ datapoints,
+which again is due to the calibration error previously pointed out. All results involving the $\delta ^{17}O$ measurements are therefore
+to be discarded and will be displayed in parentheses going further.
+The fits to $\delta ^{18}O$ and $\delta D$ are accepted with very good probability which may even indicate an overestimation of errors.
+%% Mention dependence on isotope and temperature explicitly!!
+The fractionation factors per temperature for each isotope are plotted in Figure~\ref{evap_frac_fac_per_temp}.
+Apart from the faulty $^{17}\mathrm{O}$-measurement, approximating with a linear function yields a positive slope with significant deviation from 0,
+indicating a drift towards $\alpha = 1$ with rising temperature, corresponding to stronger fractionation at lower temperatures, which is to be expected.
+The fractionation factors of $^2 \mathrm{H}$ are significantly lower than those of $^{18/(17)}\mathrm{O}$ at equal temperature, which is again expected due to larger difference in relative masses and therefore energy levels.
+%%admittably, 3 data points per isotope are not the strongest foundation!
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width = \textwidth]{figures/evap_frac_fac_over_temp.png}
+    \caption{Fractionation factor over Temperature for all measured Isotopes. The gray error bars represent the calibration errors obtained from the standard deviation of the measured in-house standards (that were not used as calibration anchors) from their reference value, added to the statistical errors (blue). Only the latter (blue errors) are considered for the fit.}
+    \label{evap_frac_fac_per_temp}
+\end{figure*}
 
 
 \section{Discussion}
 
-\end{multicols}
-
 \bibliographystyle{plain}
 \bibliography{refs}
+
+\end{multicols}
+
+
 
 \newpage
 %\includepdf[pagecommand = \section{Appendix}, scale = 0.75, pages = 1]{figures/jupyter.pdf}
