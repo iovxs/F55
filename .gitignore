@@ -1,1 +1,9 @@
 /Receipt_2026-12-02_190132.jpg
+
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.gz
