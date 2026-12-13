@@ -203,7 +203,7 @@ Therefore, an equilibrium between the water and the vapor is reached.
 
 \paragraph{Local rainwater samples}
 In addition to the five Rainwater samples from 2026 measured during the experiment, 
-a database of rainwater values covering the years from 2014 to 2014 is employed to investigate annual trends in isotope ratios. 
+a database of rainwater values covering the years from 2014 to 2024 is employed to investigate annual trends in isotope ratios. 
 The stacked historical measurements as well as our own values are displayed in Figure~\ref{rain_annual}.
 
 \noindent
@@ -229,13 +229,88 @@ By the time the air mass reaches Heidelberg, most of the original vapor has alre
 In winter, the colder temperatures cause more rainout along the path, so this effect is stronger.
 Additionally, in summer, raindrops can partially evaporate on their way down from the cloud (sub-cloud evaporation), so the rain reaching the ground is isotopically heavier.
 
+Plotting the current and historical rainwater samples against the GMWL (Figure~\ref{rain_waterline}) shows that, apart from a few exceptions, almost all measurements lie very close to the line.
+This is hardly surprising, as the GMWL was derived from exactly such meteoric waters, i.e.\ water of direct atmospheric origin (rain, snow).
+In the upper right of the diagram, the aforementioned outliers can be found (as is the case for the global data as well, see \cite{F55manual}, Section 2.1.3).
+These are most likely rain samples from very hot summer days, on which the drops can already partially re-evaporate in the air, as described above.
+Since this evaporation is a (partly) kinetic process, the remaining drops are enriched in heavy isotopes along a line with a slope smaller than 8,
+shifting them towards higher $\delta ^{18}\mathrm{O}$ values and below the GMWL.
+
+\begin{minipage}{\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{figures/rainwater_waterline.png}
+    \captionof{figure}{$\delta \mathrm{D}$ over $\delta ^{18}\mathrm{O}$ of the historical Heidelberg rainwater data (blue) and our own measurements (stars) in comparison to the GMWL.}
+    \label{fig:rain_waterline}
+\end{minipage}
+
+
 \paragraph{Locating unknown samples}
 Finally, samples from unknown locations were measured and consequently compared to a database of values containing the samples.
 For this, least-distance search in error space was used and the three most likely candidates for each sample were extracted (see Table~\ref{unknowns}).
 
-\begin{table*}
-    
+
+\begin{table*}[!ht]
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{l c c | l l c c c}
+        \toprule
+        \multicolumn{3}{c|}{Measured sample} & \multicolumn{5}{c}{Nearest database candidates} \\
+        Tag & $\delta \mathrm{D}$ [\textperthousand] & $\delta ^{18}\mathrm{O}$ [\textperthousand]
+            & Name & Origin & $\delta \mathrm{D}$ [\textperthousand] & $\delta ^{18}\mathrm{O}$ [\textperthousand] & $d$ [$\sigma$] \\
+        \midrule
+        W040 & $-95.2 \pm 0.6$  & $-13.68 \pm 0.03$ & Arkina                         & Rhäzüns, Switzerland & $-94.1$ & $-13.11$ & $5.4$  \\
+             &                  &                   & Imsdal                         & Imsdal, Norway & $-95.0$ & $-12.98$ & $6.1$  \\
+             &                  &                   & Valser Classic                 & Switzerland & $-91.6$ & $-12.86$ & $10.0$ \\
+        \midrule
+        W015 & $-73.8 \pm 1.0$  & $-11.18 \pm 0.24$ & Izvorul Minunilor              & Stana de Vale, Romania & $-73.0$ & $-10.71$ & $4.3$  \\
+             &                  &                   & Bucovina                       & Dorna Candrenilor, Romania & $-73.7$ & $-10.60$ & $5.0$  \\
+             &                  &                   & Radenska                       & Radenci, Slovenia & $-73.8$ & $-10.57$ & $5.3$  \\
+        \midrule
+        W056 & $-52.0 \pm 0.9$  & $-7.56 \pm 0.15$  & Fairbourne Springs (Coop) & Churchstoke, UK & $-52.2$ & $-7.69$  & $1.2$  \\
+             &                  &                   & Icelandic Glacial              & Strandakirkja, Iceland & $-52.7$ & $-7.54$  & $1.4$  \\
+             &                  &                   & Christinen Naturelle           & Bielefeld, Germany & $-53.3$ & $-7.84$  & $3.4$  \\
+        \midrule
+        W099 & $-128.1 \pm 0.9$ & $-16.84 \pm 0.22$ & Canada's Whistler              & Birken, Canada & $-125.2$ & $-16.21$ & $7.9$  \\
+             &                  &                   & Lake water                     & Lake Baikal, Russia & $-122.8$ & $-15.63$ & $14.7$ \\
+             &                  &                   & Clear Alaskan Glacial          & Anchorage, USA & $-143.0$ & $-18.46$ & $32.0$ \\
+        \midrule
+        K020 & $-27.7 \pm 1.0$  & $-2.33 \pm 0.08$  & Spring                         & Mena Creek, Australia & $-20.5$ & $-4.24$  & $21.6$ \\
+             &                  &                   & Monchique                      & Monchique, Portugal & $-23.7$ & $-4.73$  & $22.2$ \\
+             &                  &                   & Cristal                        & Mérida, Mexico & $-29.5$ & $-5.01$  & $23.5$ \\
+        \bottomrule
+    \end{tabular}
+    \caption{Measured $\delta$-values of the unknown samples and the three nearest candidates from the database.
+    The distance $d$ is the Euclidean distance in the $(\delta \mathrm{D}, \delta ^{18}\mathrm{O})$-plane, with each axis scaled by the respective calibration uncertainty.}
+    \label{unknowns}
 \end{table*}
+
+Unfortunately, in almost all cases the top candidates lie too close to each other to unambiguously determine the place of origin
+and the errors are consistently significant.
+Nevertheless, certain trends can be identified:
+\begin{itemize}
+    \item \textbf{W040:} Two of the candidates come from Switzerland. Researching the producers reveals that all three springs lie deep underground at the foot of mountains.
+    \item \textbf{W015:} Two of the candidates come from Romania and are fed by springs at high altitude ($\sim 1000\,\mathrm{m}$) in the middle of mountainous regions.
+    \item \textbf{W056:} Two of the three candidates come from temperate regions in central Europe and have similar distances to the ITCZ.
+    \item \textbf{W099:} All three candidates come from similar latitudes and originate close to large lakes (Lake Baikal, Eklutna Lake), which are predominantly fed by glaciers.
+    \item \textbf{K020:} All three candidates can at least roughly be assigned to a subtropical climate and are all located very close to the coast.
+\end{itemize}
+
+In this context, a few general remarks can be made on the geographical trends of isotope values in Europe.
+The map on page 45 of \cite{F55manual} shows that the typical propagation of precipitation across the continent is well reflected in the isotope data:
+weather typically moves inland from a west-northwesterly direction and becomes increasingly depleted in heavy isotopes as it travels towards the Alps.
+
+Owing to their considerable elevation, the Alps act as a barrier for precipitation coming from the southern Mediterranean, since most of the moisture already rains out while the air ascends.
+The remaining water, depleted in heavy isotopes, then falls as precipitation and, together with altitude effects, leads to strongly depleted water in the highest parts of the Alps.
+
+The same effect can be observed east of the Scandinavian mountains, where the prevailing westerlies force moist Atlantic air to rise over the mountains.
+Most of the moisture rains out on the western side, so that the descending air, often as a dry foehn wind, carries only the depleted residual vapor.
+The precipitation forming east of the mountains is therefore strongly depleted.
+
+Accordingly, further regions with strongly depleted water are expected on the eastern side of the Balkan Mountains and the Pyrenees, as well as in central and western Turkey.
+Coastal regions, especially western ones, should be less depleted, while the depletion increases progressively further inland, particularly towards the east, up to the Ural Mountains.
+
+
 
 \section{Discussion}
 
