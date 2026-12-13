@@ -40,7 +40,7 @@
 \begin{multicols}{2}
 \section{Introduction}
 Stable isotopes of water are natural tracers of the hydrological cycle, since every phase change slightly shifts their relative abundances (fractionation).
-The theoretical background summarized here follows \cite{F55manual}.
+The theoretical background presented here roughly follows \cite{F55manual}.
 
 \paragraph{Notation}
 Isotopes of an element differ only in their number of neutrons and thereby in mass; molecules differing only in their isotopic composition are called isotopologues. 
@@ -132,9 +132,9 @@ Five samples of unknown origin were analyzed in order to use their isotope fract
 
         T [°C]  &   $\alpha_{\mathrm{D}}$ & $\chi ^2_{\mathrm{red}}  \, (\alpha_{\mathrm{D}})$  &  $\alpha_{^{18}\mathrm{O}}$   & $\chi ^2_{\mathrm{red}} \, (\alpha_{^{18}\mathrm{O}})$  &   $\alpha_{^{17}\mathrm{O}}$  & $\chi ^2_{\mathrm{red}} \, (\alpha_{^{17}\mathrm{O}})$ \\
         \hline
-        $40$    &   $0.923 \pm 0.013$   &   $0.21$     &   $0.9768 \pm 0.0011$ &   $0.07$     &   $0.986 \pm 0.005$   &   $2.53$    \\
-        $50$    &   $0.941 \pm 0.006$   &   $0.26$     &   $0.9859 \pm 0.0009$ &   $0.47$     &   $0.951 \pm 0.017$   &   $122.83$ \\
-        $60$    &   $0.9481 \pm 0.0012$ &   $0.12$     &   $0.9820 \pm 0.0003$ &   $0.20$     &   $0.9866 \pm 0.0023$ &   $20.96$  \\
+        $40$    &   $0.923 \pm 0.013$   &   $0.21$     &   $0.9768 \pm 0.0011$ &   $0.07$     &   ($0.986 \pm 0.005$)   &   $2.53$    \\
+        $50$    &   $0.941 \pm 0.006$   &   $0.26$     &   $0.9859 \pm 0.0009$ &   $0.47$     &   ($0.951 \pm 0.017$)   &   $122.83$  \\
+        $60$    &   $0.9481 \pm 0.0012$ &   $0.12$     &   $0.9820 \pm 0.0003$ &   $0.20$     &   ($0.9866 \pm 0.0023$) &   $20.96$   \\
 
     \end{tabular}
     \caption{Fractionation factors determined by regression.}
@@ -197,12 +197,45 @@ At the start the Isotopes in air show little change, as the predominant moisture
 the evaporating water is more and more enriched with heavy isotopes and the Isotopes in the water vapor get heavier than those in the room air.
 After evaporation is complete, the heavy isotope concentration falls again to room level, as room air mixes with the remaining water vapor.
 
-
-
-The process is not solely kinetic as the water content of the air reaches saturation approximately halfway through the evaporation.
+It is to mention that the process is not solely kinetic as the water content of the air reaches saturation approximately halfway through the evaporation.
 Therefore, an equilibrium between the water and the vapor is reached.
-
 %%could be combatted by upping air flow through the vial!!
+
+\paragraph{Local rainwater samples}
+In addition to the five Rainwater samples from 2026 measured during the experiment, 
+a database of rainwater values covering the years from 2014 to 2014 is employed to investigate annual trends in isotope ratios. 
+The stacked historical measurements as well as our own values are displayed in Figure~\ref{rain_annual}.
+
+\noindent
+\begin{figure*}
+    \centering
+    \includegraphics[width = \textwidth]{figures/rainwater_annual.png}
+    \caption{Stacked annual cycles of $\delta ^{18}\mathrm{O}$ and $\delta \mathrm{D}$ measurements. Historical data from the databank is color-mapped, our own maesurements are highlighted with stars.}
+    \label{rain_annual}
+\end{figure*}
+
+Over the entire time series, no significant long-term trend is apparent over the past years. 
+However, a rough seasonal pattern can already be seen, with rainwater in winter being noticeably lighter than in summer.
+The stacked annual cycles (Figure~\ref{rain_annual}) show this trend more clearly: 
+in summer, the bulk of the values lies around $\delta \mathrm{D} \approx -30\,\text{\textperthousand}$ and $\delta ^{18}\mathrm{O} \approx -5\,\text{\textperthousand}$, 
+whereas in winter they drop to about $\delta \mathrm{D} \approx -60\,\text{\textperthousand}$ and $\delta ^{18}\mathrm{O} \approx -10\,\text{\textperthousand}$.
+At first glance this seems contradictory: since fractionation is stronger at lower temperatures, the condensate in winter should be more enriched in heavy isotopes relative to the vapor, 
+i.e.\ winter rain would be expected to be heavier than summer rain.
+This neglects the seasonal effect described in \cite{F55manual}: 
+the precipitation in Heidelberg does not mainly come from local evaporation, but from air masses that took up their moisture over the considerably warmer oceans.
+Along the long path inland, a large share of the vapor rains out as soon as the air mass first cools over the continent, and this condensate is enriched in heavy isotopes. 
+As rainout is itself a Rayleigh process, the remaining vapor becomes increasingly depleted. 
+By the time the air mass reaches Heidelberg, most of the original vapor has already rained out, and the precipitation formed from the small remainder is strongly depleted in heavy isotopes. 
+In winter, the colder temperatures cause more rainout along the path, so this effect is stronger.
+Additionally, in summer, raindrops can partially evaporate on their way down from the cloud (sub-cloud evaporation), so the rain reaching the ground is isotopically heavier.
+
+\paragraph{Locating unknown samples}
+Finally, samples from unknown locations were measured and consequently compared to a database of values containing the samples.
+For this, least-distance search in error space was used and the three most likely candidates for each sample were extracted (see Table~\ref{unknowns}).
+
+\begin{table*}
+    
+\end{table*}
 
 \section{Discussion}
 
