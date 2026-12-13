@@ -161,6 +161,22 @@ $$ \delta = (1 + \delta_0) \left( \frac{N}{N_0} \right)^{\alpha - 1} - 1 $$
 to the data points. The optimal values for $\alpha$ are listed in Table~\ref{evap_frac_fac}
 alongside their $\chi^2$-values.
 
+
+
+\begin{figure*}[!ht]
+    \centering
+    \includegraphics[width = \textwidth]{figures/evap_frac_fac_over_temp.png}
+    \caption{Fractionation factor over Temperature for all measured Isotopes. The gray error bars represent the calibration errors obtained from the standard deviation of the measured in-house standards (that were not used as calibration anchors) from their reference value, added to the statistical errors (blue). Only the latter (blue errors) are considered for the fit.}
+    \label{evap_frac_fac_per_temp}
+\end{figure*}
+
+\begin{figure*}[!hb]
+    \centering
+    \includegraphics[width = \textwidth]{figures/droplet.png}
+    \caption{Water content (top) in air as well as its $\delta$-values during the evaporation of a water droplet.}
+    \label{droplet}
+\end{figure*}
+
 The $\chi^2$-test clearly rejects the model for the $\delta ^{17}O$ datapoints,
 which again is due to the calibration error previously pointed out. All results involving the $\delta ^{17}O$ measurements are therefore
 to be discarded and will be displayed in parentheses going further.
@@ -169,16 +185,24 @@ The fits to $\delta ^{18}O$ and $\delta D$ are accepted with very good probabili
 The fractionation factors per temperature for each isotope are plotted in Figure~\ref{evap_frac_fac_per_temp}.
 Apart from the faulty $^{17}\mathrm{O}$-measurement, approximating with a linear function yields a positive slope with significant deviation from 0,
 indicating a drift towards $\alpha = 1$ with rising temperature, corresponding to stronger fractionation at lower temperatures, which is to be expected.
-The fractionation factors of $^2 \mathrm{H}$ are significantly lower than those of $^{18/(17)}\mathrm{O}$ at equal temperature, which is again expected due to larger difference in relative masses and therefore energy levels.
+The fractionation factors of $^2 \mathrm{H}$ are significantly lower than those of $^{18/(17)}\mathrm{O}$ at equal temperature, 
+which is again expected due to larger difference in relative masses and therefore energy levels. \\\\
+
 %%admittably, 3 data points per isotope are not the strongest foundation!
 
-\begin{figure*}[!t]
-    \centering
-    \includegraphics[width = \textwidth]{figures/evap_frac_fac_over_temp.png}
-    \caption{Fractionation factor over Temperature for all measured Isotopes. The gray error bars represent the calibration errors obtained from the standard deviation of the measured in-house standards (that were not used as calibration anchors) from their reference value, added to the statistical errors (blue). Only the latter (blue errors) are considered for the fit.}
-    \label{evap_frac_fac_per_temp}
-\end{figure*}
+\paragraph{Evaporation of a droplet}
+The air measurements during evaporation of a water droplet, displayed in Figure~\ref{droplet}, follow expectations:
+At the start the Isotopes in air show little change, as the predominant moisture in the air already stems from evaporation in a Rayleigh-Proccess 
+(a significant part of the water vapor stems from our evaporation measurements conducted at the same time without a fume hood). Towards the end, 
+the evaporating water is more and more enriched with heavy isotopes and the Isotopes in the water vapor get heavier than those in the room air.
+After evaporation is complete, the heavy isotope concentration falls again to room level, as room air mixes with the remaining water vapor.
 
+
+
+The process is not solely kinetic as the water content of the air reaches saturation approximately halfway through the evaporation.
+Therefore, an equilibrium between the water and the vapor is reached.
+
+%%could be combatted by upping air flow through the vial!!
 
 \section{Discussion}
 
